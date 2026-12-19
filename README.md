@@ -1,16 +1,72 @@
-# React + Vite
+# ✈️ SkyManage
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Application web de gestion des vols et des réservations aériennes.**
 
-Currently, two official plugins are available:
+## 📌 Présentation
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+SkyManage est une application web développée avec React. Elle permet de gérer les vols, les avions, les destinations et les réservations à travers une interface simple, moderne et intuitive.
 
-## React Compiler
+## 🚀 Fonctionnalités
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🔐 Connexion et déconnexion.
+- ✈️ Gestion des vols : ajout, modification et suppression.
+- 🛩️ Gestion des avions.
+- 🌍 Gestion des destinations.
+- 🎫 Gestion des réservations.
+- 📊 Tableau de bord et statistiques.
+- ⚙️ Gestion des paramètres du profil.
+- 💾 Sauvegarde des données avec LocalStorage.
+- ✅ Vérification de la capacité des avions et des réservations.
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies utilisées
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- LocalStorage
+- Git & GitHub
+
+## 💻 Installation
+
+1. Cloner le projet :
+
+```bash
+git clone https://github.com/ayajokh076/SkyManage.git
+```
+
+2. Accéder au dossier :
+
+```bash
+cd SkyManage
+```
+
+3. Installer les dépendances :
+
+```bash
+npm install
+```
+
+4. Lancer le projet :
+
+```bash
+npm run dev
+```
+
+## 🔑 Accès à la démonstration
+
+- Email : `admin@skymanage.com`
+- Mot de passe : `admin123`
+
+*Authentification de démonstration uniquement. Ne pas utiliser ces identifiants pour un système réel.*
+
+## 👩‍💻 Auteur
+
+**Aya Jokh**
+
+GitHub : [@ayajokh076](https://github.com/ayajokh076)
+
+---
+
+⭐ Merci de visiter mon projet SkyManage !
